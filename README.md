@@ -30,7 +30,8 @@ Simpan screenshot aplikasi pada mode terang dan gelap di folder `screenshots`.
 
 Mode terang | Mode gelap
 --- | ---
-![Mode terang](screenshots/terang.png) | ![Mode gelap](screenshots/gelap.png)
+<img width="1901" height="895" alt="image" src="https://github.com/user-attachments/assets/9ef85251-e3b1-4888-b0a4-46dd9c6c01b5" />
+ <img width="1911" height="900" alt="image" src="https://github.com/user-attachments/assets/11ad73ef-49cb-43a0-99ef-04283797419b" />
 
 ## Diagram Widget Tree
 

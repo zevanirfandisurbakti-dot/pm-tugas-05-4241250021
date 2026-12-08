@@ -26,8 +26,6 @@ kategori, dan menyimpan menu favorit.
 
 ## Tangkapan Layar
 
-Simpan screenshot aplikasi pada mode terang dan gelap di folder `screenshots`.
-
 Mode terang | Mode gelap
 --- | ---
 <img width="1901" height="895" alt="image" src="https://github.com/user-attachments/assets/9ef85251-e3b1-4888-b0a4-46dd9c6c01b5" />
